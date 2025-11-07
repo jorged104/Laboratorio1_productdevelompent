@@ -1,4 +1,4 @@
-dataset_path: data/dataset_v2.csv
+dataset_path: data/dataset_v3.csv
 
 target: "MedHouseVal"
 models:
