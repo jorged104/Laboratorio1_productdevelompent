@@ -1,0 +1,26 @@
+stages:
+  preprocess:
+    cmd: uv run src/preprocess.py
+    deps:
+    - src/preprocess.py
+    - data/dataset_v2.csv
+    - params.yml
+    outs:
+    - data/processed.csv
+
+  train:
+    cmd: uv run src/train.py
+    deps:
+      - src/train.py
+      - data/processed.csv
+      - params.yml
+    metrics:
+      - metrics.json:
+          cache: false
+
+
+  evaluate:
+    cmd: uv run src/evaluate.py
+    deps:
+    - src/evaluate.py
+    - metrics.json
