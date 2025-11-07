@@ -1,0 +1,17 @@
+dataset_path: data/dataset_v1.csv
+
+target: "MedHouseVal"
+models:
+  linear:
+    type: LinearRegression
+  random_forest:
+    type: RandomForestRegressor
+    params:
+      n_estimators: 200
+      max_depth: 8
+  gradient_boosting:
+    type: GradientBoostingRegressor
+    params:
+      n_estimators: 150
+      learning_rate: 0.1
+      max_depth: 3
