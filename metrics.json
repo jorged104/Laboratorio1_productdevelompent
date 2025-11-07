@@ -1,0 +1,25 @@
+{
+  "best_model": "gradient_boosting",
+  "metrics": {
+    "linear": {
+      "r2": 0.5757877060324514,
+      "rmse": 0.7455813830127758,
+      "mae": 0.5332001304956567
+    },
+    "random_forest": {
+      "r2": 0.7409450376778648,
+      "rmse": 0.5826387804504468,
+      "mae": 0.40033001601245105
+    },
+    "gradient_boosting": {
+      "r2": 0.7897266548652478,
+      "rmse": 0.5249229270562743,
+      "mae": 0.35940600118212845
+    }
+  },
+  "target": "MedHouseVal",
+  "n_features": 8,
+  "n_train": 16512,
+  "n_test": 4128,
+  "model_path": "models\\best_model.pkl"
+}
